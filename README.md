@@ -61,7 +61,7 @@ Today, I continue expanding my expertise in business intelligence, workforce ana
 
 ## Projects
 
--  Retail Sales & Profitability Analytics Dashboard | Power BI
+-  [Retail Sales & Profitability Analytics Dashboard | Power BI](https://github.com/DianneJ/superstore-sales-analytics-dashboard)
    - Developing an interactive Power BI dashboard that analyzes sales, profitability, customer segments, and regional performance to support data-driven business decisions and identify growth opportunities.
 
 - [HR Analytics Dashboard (Power BI)](https://github.com/DianneJ/HR-Analytics-Dashboard)
