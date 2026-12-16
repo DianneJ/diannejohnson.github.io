@@ -61,6 +61,7 @@ Today, I continue expanding my expertise in business intelligence, workforce ana
 
 ## Projects
 
+- [Superstore Sales Analytics Dashboard](https://github.com/DianneJ/superstore-sales-analytics-dashboard)
 - [Retail Sales & Profitability Analytics Dashboard (Power BI)](https://github.com/DianneJ/superstore-sales-analytics-dashboard)
    - Developed a multi-page Power BI analytics solution featuring data profiling, dimensional modeling, DAX measures, profitability analysis, and executive recommendations. Reduced data redundancy by 31% through star schema optimization and identified product mix as a stronger profitability driver than discounting alone.
 
